@@ -123,30 +123,36 @@
   // ---------- Date Window Resolution ----------
   function computeAnchorDate() {
     const todayIso = toIsoDate(new Date());
+    const tomorrowIso = addDays(todayIso, 1);
     const thirtyDaysAgo = addDays(todayIso, -30);
+
+    let latest = "";
+    for (const inc of state.allIncidents) {
+      const d = getPrimaryDate(inc);
+      if (d && d > latest) {
+        latest = d;
+      }
+    }
 
     const hasRecentRelativeToToday = state.allIncidents.some((inc) => {
       const d1 = inc.occurredAt || "";
       const d2 = inc.disclosedAt || "";
-      return (d1 >= thirtyDaysAgo && d1 <= todayIso) || (d2 >= thirtyDaysAgo && d2 <= todayIso);
+      return (
+        (d1 >= thirtyDaysAgo && d1 <= tomorrowIso) ||
+        (d2 >= thirtyDaysAgo && d2 <= tomorrowIso)
+      );
     });
 
     if (hasRecentRelativeToToday) {
-      state.anchorDate = todayIso;
+      // Account for timezone differences (e.g. UTC+7 disclosures viewed from UTC-8)
+      state.anchorDate = latest > todayIso && latest <= tomorrowIso ? latest : todayIso;
       state.usingDatasetAnchor = false;
       return;
     }
 
     // Fallback gracefully if someone opens the static site far after last dataset update
-    let latest = todayIso;
-    for (const inc of state.allIncidents) {
-      const d = getPrimaryDate(inc);
-      if (d && (latest === todayIso || d > latest)) {
-        latest = d;
-      }
-    }
-    state.anchorDate = latest;
-    state.usingDatasetAnchor = latest !== todayIso;
+    state.anchorDate = latest || todayIso;
+    state.usingDatasetAnchor = Boolean(latest && latest !== todayIso);
   }
 
   function applyPreset(presetKey) {

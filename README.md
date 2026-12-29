@@ -26,7 +26,7 @@ cyberattack-map/
 │   ├── countries.js       # Danh mục mã ISO-3166 & tên quốc gia tiếng Việt
 │   ├── map.js             # Thành phần bản đồ thế giới tương tác (SVG + zoom/pan)
 │   └── app.js             # Quản lý bộ lọc thời gian, bảng/thẻ, ngăn kéo chi tiết
-├── data/incidents.json    # Bộ dữ liệu tĩnh các cuộc tấn công mạng (222 sự cố, 2024–2026)
+├── data/incidents.json    # Bộ dữ liệu tĩnh các cuộc tấn công mạng (234 sự cố, 2024–2026)
 └── vendor/                # Thư viện bản đồ đóng gói sẵn (d3-array, d3-geo, topojson-client, countries-110m.json)
 ```
 
