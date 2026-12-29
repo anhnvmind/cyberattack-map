@@ -161,6 +161,71 @@
       ]
     },
     {
+      "id": "inc-2026-1227-be-banks-precautionary",
+      "occurredAt": "2026-12-27",
+      "disclosedAt": "2026-12-28",
+      "countryCode": "056",
+      "countryIso2": "BE",
+      "countryName": "Bỉ",
+      "location": "Brussels",
+      "organization": "Degroof Petercam, Nagelmackers & Beobank (Tạm ngắt dịch vụ trực tuyến phòng ngừa)",
+      "sector": "Tài chính - Ngân hàng",
+      "attackType": "Xâm nhập hệ thống",
+      "severity": "medium",
+      "threatActor": "Biện pháp phòng ngừa trước làn sóng tấn công mạng tại Bỉ & quốc tế",
+      "attackVector": "Chủ động tạm đóng website, ứng dụng di động hoặc thanh toán tức thời để rà soát an ninh (chưa xác nhận bị xâm nhập lõi)",
+      "cve": null,
+      "mitigationStatus": "Đang khắc phục",
+      "impact": {
+        "headline": "Degroof Petercam & Nagelmackers đóng website/app; Beobank tạm dừng thanh toán tức thời nhằm kiểm tra an toàn hệ thống",
+        "recordsExposed": "Chưa ghi nhận rò rỉ dữ liệu tại 3 ngân hàng này; hệ thống lõi Degroof Petercam được khẳng định không bị ảnh hưởng",
+        "financialLoss": "Chưa ghi nhận thất thoát tiền mặt",
+        "operationalDisruption": "Gián đoạn website, ứng dụng di động và thanh toán tức thời cuối tháng 12; cảnh báo khách hàng lừa đảo qua điện thoại/SMS/WhatsApp",
+        "details": "Trước làn sóng tấn công mạng dồn dập tại Bỉ (sau sự cố Argenta ngày 18/12) và quốc tế, Degroof Petercam và Nagelmackers chủ động đóng website và ứng dụng di động để kiểm tra an toàn, trong khi Beobank tạm dừng tính năng thanh toán tức thời. Liên đoàn khu vực tài chính Bỉ (Febelfin) xác nhận đây là biện pháp phòng ngừa cần thiết nhưng chưa xác nhận có xâm nhập trực tiếp."
+      },
+      "summary": "Ba ngân hàng tại Bỉ gồm Degroof Petercam, Nagelmackers và Beobank đã chủ động tạm ngắt website, ứng dụng di động hoặc thanh toán tức thời cuối tháng 12/2026 để rà soát an ninh trước làn sóng tấn công mạng gia tăng.",
+      "technicalNotes": "Theo VRT NWS (27/12) và La Libre (28/12), chưa có bằng chứng xác nhận tấn công thành công vào hệ thống lõi của 3 ngân hàng này; tuy nhiên khách hàng được khuyến cáo cảnh giác cao độ trước chiêu trò lừa đảo mạo danh hỗ trợ khôi phục truy cập.",
+      "timeline": [
+        {
+          "date": "2026-12-27",
+          "event": "Đài VRT NWS đưa tin loạt ngân hàng Bỉ chủ động tạm ngừng kênh trực tuyến để kiểm tra an toàn"
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Báo La Libre và TTXVN tại Brussels cập nhật phát biểu của Febelfin về tình hình phòng thủ tại Degroof Petercam, Nagelmackers và Beobank"
+        }
+      ],
+      "sources": [
+        {
+          "type": "press",
+          "title": "Nhiều ngân hàng Bỉ tạm ngắt dịch vụ trực tuyến trước làn sóng tấn công mạng",
+          "publisher": "VietnamPlus (TTXVN tại Brussels)",
+          "url": "https://www.vietnamplus.vn/nhieu-ngan-hang-bi-tam-ngat-dich-vu-truc-tuyen-truoc-lan-song-tan-cong-mang-post1157225.vnp",
+          "publishedAt": "2026-12-28",
+          "verification": "verified",
+          "excerpt": "Phóng viên TTXVN tại Brussels tường thuật động thái tạm đóng website/ứng dụng của Degroof Petercam, Nagelmackers, tạm dừng thanh toán tức thời tại Beobank và phát biểu của Febelfin."
+        },
+        {
+          "type": "press",
+          "title": "Nhiều ngân hàng Bỉ tạm ngắt dịch vụ trực tuyến trước làn sóng tấn công mạng",
+          "publisher": "Vietstock (dẫn VietnamPlus)",
+          "url": "https://vietstock.vn/2026/12/nhieu-ngan-hang-bi-tam-ngat-dich-vu-truc-tuyen-truoc-lan-song-tan-cong-mang-772-1528722.htm",
+          "publishedAt": "2026-12-29",
+          "verification": "verified",
+          "excerpt": "Vietstock dẫn lại bản tin TTXVN về chuỗi tạm ngưng phòng ngừa của các ngân hàng Bỉ và làn sóng sự cố tại cơ quan công quyền Bỉ."
+        },
+        {
+          "type": "personal",
+          "title": "Ayvens Bank Locks Out Savers: Who Else Is Offline (citing VRT NWS & La Libre)",
+          "publisher": "PlayCISO (Blog phân tích độc lập — dẫn VRT NWS 27/12 & La Libre 28/12)",
+          "url": "https://playciso.com/blog/ayvens-bank-nibc-belgian-banks-offline-cyber",
+          "publishedAt": "2026-12-29",
+          "verification": "corroborated",
+          "excerpt": "Đối chiếu nguồn báo chí Bỉ gốc (VRT NWS, La Libre) xác nhận động thái phòng ngừa của Degroof Petercam, Nagelmackers và Beobank."
+        }
+      ]
+    },
+    {
       "id": "inc-2026-1228-in-rajasthan-bhamashah",
       "occurredAt": "2026-12-23",
       "disclosedAt": "2026-12-28",
@@ -184,7 +249,7 @@
         "details": "Trung tâm Dữ liệu Bhamashah (bang Rajasthan) bị tấn công ngày 23/12, buộc chính quyền tắt hơn 100 website từ ngày 24/12. Đơn tố cáo (FIR) nộp ngày 25/12 theo Điều 43, 66, 70 Luật CNTT Ấn Độ nêu rõ lỗ hổng IIS và ransomware Sorry (cổng đăng ký đất đai e-Panjiyan bị nhắm đầu tiên). Sự cố kéo theo gián đoạn cổng Financial Inclusion Gateway của 29 ngân hàng hợp tác xã."
       },
       "summary": "Cuộc tấn công ransomware 'Sorry' nhắm vào Trung tâm Dữ liệu Bhamashah của bang Rajasthan (Ấn Độ) ngày 23/12/2026 đã đánh sập hơn 100 website chính phủ và làm gián đoạn cổng tài chính vi mô của 29 ngân hàng hợp tác xã.",
-      "technicalNotes": "Sự cố xảy ra đúng 15 ngày sau bản vá NemesIIS (08/12/2026) trong khi Sở CNTT đang tiến hành cập nhật. Lưu ý: việc gắn đích danh CVE-2026-142748 dựa trên nguồn Bhaskar English (qua TechBag) và chưa có báo cáo pháp y chính thức công khai, nhưng Unit 42 và Sophos đã xác nhận ransomware Sorry sử dụng chuỗi khai thác NemesIIS (w3wp.exe -> MSBuild.exe -> FileEncryptor20) trong các vụ khác.",
+      "technicalNotes": "Đơn tố cáo hình sự (FIR) nộp ngày 25/12 tại Đồn Cảnh sát Mạng Trung tâm Jaipur (Central Cyber Police Station) theo Điều 43, 66 và 70 Luật CNTT Ấn Độ; Cơ quan Tình báo Ấn Độ (IB) và CERT-In đã trực tiếp tiếp quản điều tra nhằm xác định dữ liệu có bị mã hóa hay trích xuất hay không. Đơn tố cáo đặt nghi vấn về khoảng trễ cập nhật bản vá IIS kể từ cảnh báo đầu tháng 12, trong khi Sở CNTT (DoITC) khẳng định đang tiến hành cập nhật và hơn 300 dịch vụ khác tại Bhamashah vẫn vận hành bình thường.",
       "timeline": [
         {
           "date": "2026-12-23",
@@ -230,6 +295,33 @@
           "publishedAt": "2026-12-17",
           "verification": "verified",
           "excerpt": "Unit 42 phân tích chuỗi khai thác NemesIIS triển khai ransomware .sorry trong bộ nhớ qua MSBuild.exe chỉ trong vài giây."
+        },
+        {
+          "type": "press",
+          "title": "CERT-In, IB probe Rajasthan cyberattack as 100+ govt sites stay down",
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/city/jaipur/cert-in-ib-probe-rajasthan-cyberattack-as-100-govt-sites-stay-down/articleshow/137069831.cms",
+          "publishedAt": "2026-12-26",
+          "verification": "verified",
+          "excerpt": "Times of India đưa tin CERT-In và Cục Tình báo (IB) vào cuộc điều tra tại Trung tâm dữ liệu Bhamashah khi hơn 100 trang web chính phủ bang vẫn ngoại tuyến."
+        },
+        {
+          "type": "press",
+          "title": "Rajasthan govt websites hit by suspected ransomware threat; CMO, state assembly sites inaccessible",
+          "publisher": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/india-news/rajasthan-govt-websites-hit-by-suspected-ransomware-threat-cmo-state-assembly-sites-inaccessible-101798266851440.html",
+          "publishedAt": "2026-12-26",
+          "verification": "verified",
+          "excerpt": "Hindustan Times xác nhận nhiều trang web trọng yếu gồm Văn phòng Thủ hiến và Nghị viện bang Rajasthan ngừng truy cập do nghi vấn ransomware."
+        },
+        {
+          "type": "press",
+          "title": "Several Rajasthan govt websites remain inaccessible amid suspected ransomware threat",
+          "publisher": "The Economic Times",
+          "url": "https://m.economictimes.com/news/india/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/articleshow/137054137.cms",
+          "publishedAt": "2026-12-26",
+          "verification": "verified",
+          "excerpt": "The Economic Times dẫn phản hồi của DoITC về hơn 300 dịch vụ vẫn hoạt động và quá trình phối hợp cùng CERT-In."
         }
       ]
     },
@@ -413,31 +505,39 @@
       "countryIso2": "CN",
       "countryName": "Trung Quốc",
       "location": "Toàn quốc",
-      "organization": "Hơn 50 doanh nghiệp thanh toán tại Trung Quốc",
+      "organization": "Hơn 50 tổ chức thanh toán Trung Quốc (qua hệ thống ERP/OPA Kingdee & Yonyou)",
       "sector": "Tài chính - Ngân hàng",
       "attackType": "Tấn công sử dụng AI",
       "severity": "critical",
       "threatActor": "Nhóm tin tặc sử dụng công cụ tấn công tự động hóa bằng AI",
-      "attackVector": "Tin tặc ứng dụng AI xâm nhập hàng loạt tài khoản thanh toán doanh nghiệp dịp cuối năm",
+      "attackVector": "Tin tặc dùng AI khai thác lỗ hổng ERP & tự động hóa văn phòng (OPA — chủ yếu Kingdee & Yonyou), sửa mã nguồn và gửi lệnh chuyển tiền trái phép qua kết nối trực tiếp tới ngân hàng",
       "cve": null,
       "mitigationStatus": "Đang điều tra",
       "impact": {
-        "headline": "Hơn 50 doanh nghiệp thanh toán bị xâm nhập tài khoản bằng AI trong làn sóng tấn công tài chính châu Á cuối năm",
+        "headline": "Hơn 50 tổ chức thanh toán bị thao túng lệnh chuyển tiền đêm 24/12; một đơn vị tổn thất hàng triệu NDT (hàng trăm nghìn USD)",
         "recordsExposed": "Tài khoản thanh toán của >50 doanh nghiệp (chi tiết kỹ thuật chưa công bố rộng rãi)",
-        "financialLoss": "Chưa công bố cụ thể",
-        "operationalDisruption": "Thúc đẩy các ngân hàng khu vực APAC và Ngân hàng Nhà nước Việt Nam siết chặt giám sát giao dịch dịp nghỉ lễ",
-        "details": "Nguồn tổng hợp khu vực châu Á ghi nhận tin tặc sử dụng AI xâm nhập vào tài khoản thanh toán của hơn 50 doanh nghiệp thanh toán tại Trung Quốc ngày 24/12/2026 — góp phần tạo nên làn sóng báo động đỏ tại hệ thống ngân hàng APAC cuối tháng 12."
+        "financialLoss": "Ít nhất một doanh nghiệp thiệt hại hàng triệu nhân dân tệ (hàng trăm nghìn USD); tổng thiệt hại chưa công bố",
+        "operationalDisruption": "Kingdee & Yonyou phát cảnh báo khẩn ngày 25/12; Kingdee khuyến nghị tạm ngừng thanh toán kết nối trực tiếp ngân hàng; PBOC & các ngân hàng yêu cầu bổ sung phê duyệt đa lớp",
+        "details": "Theo Caixin (Reuters, Bloomberg, SCMP dẫn lại), đêm 24/12/2026 tin tặc dùng AI khai thác lỗ hổng trong phần mềm ERP/OPA (chủ yếu từ Kingdee International Software Group và Yonyou Network Technology), chỉnh sửa mã nguồn và phát lệnh chuyển tiền trái phép trực tiếp tới ngân hàng tại hơn 50 tổ chức thanh toán Trung Quốc. Một đơn vị tổn thất hàng triệu nhân dân tệ."
       },
-      "summary": "Hơn 50 doanh nghiệp thanh toán tại Trung Quốc bị tin tặc sử dụng AI xâm nhập tài khoản thanh toán vào ngày 24/12/2026, là một trong những sự cố mở màn cho đợt báo động an ninh ngân hàng toàn khu vực châu Á dịp cuối năm.",
-      "technicalNotes": "Diễn ra đồng thời với chuỗi sự cố tại Maybank Singapore, Saraswat Bank (Ấn Độ), Japan Post Bank và động thái NHNN Việt Nam chỉ đạo tăng cường giám sát lỗ hổng, VietinBank cảnh báo giả mạo (28/12) và MSB cảnh báo mã độc iOS Coruna/DarkSword (18/12).",
+      "summary": "Trường hợp đầu tiên được ghi nhận tại Trung Quốc đại lục trong làn sóng dùng AI tấn công tài chính cuối năm 2026: đêm Giáng sinh 24/12, tin tặc xâm nhập hệ thống ERP/OPA (Kingdee, Yonyou) của hơn 50 tổ chức thanh toán để sửa mã nguồn và phát lệnh chuyển tiền trái phép tới ngân hàng.",
+      "technicalNotes": "Ngày 25/12, Kingdee và Yonyou phát cảnh báo khẩn; Kingdee khuyến nghị tạm ngừng thanh toán kết nối trực tiếp ngân hàng, bổ sung phê duyệt cấp hai, whitelist người thụ hưởng và hạn mức giao dịch. Group-IB ghi nhận từ đầu năm 2026 có 54 tổ chức tài chính toàn cầu bị tấn công bằng AI và gần 12.500 máy chủ chạy 9 khung tấn công AI tính đến 06/12 (+86% so với tháng 11).",
       "timeline": [
         {
           "date": "2026-12-24",
-          "event": "Ghi nhận chiến dịch dùng AI xâm nhập tài khoản thanh toán của hơn 50 doanh nghiệp thanh toán Trung Quốc"
+          "event": "Đêm Giáng sinh: tin tặc dùng AI xâm nhập ERP/OPA (Kingdee, Yonyou) và thao túng lệnh chuyển tiền tại >50 tổ chức thanh toán Trung Quốc"
         },
         {
-          "date": "2026-12-28",
-          "event": "Truyền thông khu vực tổng hợp làn sóng tấn công ngân hàng - thanh toán châu Á dịp lễ"
+          "date": "2026-12-25",
+          "event": "Kingdee & Yonyou phát cảnh báo khẩn; khuyến nghị tạm ngưng thanh toán kết nối trực tiếp ngân hàng sau cảnh báo an ninh từ PBOC"
+        },
+        {
+          "date": "2026-12-26",
+          "event": "Tạp chí tài chính Caixin (Trung Quốc) công bố điều tra ban đầu về thiệt hại hàng triệu NDT"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Reuters, Bloomberg, SCMP, The Business Times và VnExpress đồng loạt đưa tin quốc tế"
         }
       ],
       "sources": [
@@ -449,6 +549,42 @@
           "publishedAt": "2026-12-28",
           "verification": "corroborated",
           "excerpt": "Bài tổng hợp nêu vụ tin tặc dùng AI xâm nhập tài khoản thanh toán của hơn 50 doanh nghiệp thanh toán Trung Quốc ngày 24/12 trong bức tranh tấn công APAC."
+        },
+        {
+          "type": "press",
+          "title": "AI-powered hack hits over 50 Chinese payment firms: report (citing Caixin & Reuters)",
+          "publisher": "The Business Times (theo Reuters / Caixin)",
+          "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/ai-powered-hack-hits-over-50-chinese-payment-firms-report",
+          "publishedAt": "2026-12-27",
+          "verification": "verified",
+          "excerpt": "Dẫn nguồn gốc Caixin (26/12): hơn 50 tổ chức thanh toán bên thứ ba bị tấn công ERP/OPA (Kingdee, Yonyou) đêm 24/12, một đơn vị mất hàng triệu nhân dân tệ, PBOC phát cảnh báo."
+        },
+        {
+          "type": "press",
+          "title": "AI hacks target Chinese corporate payment links to banks, causing millions in losses",
+          "publisher": "South China Morning Post (SCMP)",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+          "publishedAt": "2026-12-27",
+          "verification": "verified",
+          "excerpt": "SCMP phân tích cơ chế xâm nhập kết nối thanh toán doanh nghiệp–ngân hàng qua phần mềm ERP Kingdee và Yonyou gây thiệt hại nhiều triệu NDT."
+        },
+        {
+          "type": "press",
+          "title": "China's First Exposed AI Fund Embezzlement Case (citing Caixin Weekly Issue 48, 2026)",
+          "publisher": "36Kr (trích Caixin Weekly)",
+          "url": "https://eu.36kr.com/en/p/4132485093123588",
+          "publishedAt": "2026-12-29",
+          "verification": "verified",
+          "excerpt": "Bản tin công nghệ Trung Quốc trích Caixin Weekly số 48/2026 phân tích vụ tin tặc dùng AI thao túng lệnh chuyển tiền qua Kingdee và Yonyou."
+        },
+        {
+          "type": "press",
+          "title": "Hacker dùng AI thao túng lệnh chuyển tiền tại 50 công ty thanh toán Trung Quốc",
+          "publisher": "VnExpress (theo Reuters, Bloomberg, Security Affairs)",
+          "url": "https://vnexpress.net/hacker-dung-ai-thao-tung-lenh-chuyen-tien-tai-50-cong-ty-thanh-toan-trung-quoc-5160741.html",
+          "publishedAt": "2026-12-27",
+          "verification": "verified",
+          "excerpt": "VnExpress tổng hợp chi tiết từ Reuters, Bloomberg, Caixin và số liệu Group-IB về làn sóng tấn công AI vào tài chính."
         }
       ]
     },
@@ -680,6 +816,71 @@
           "publishedAt": "2026-12-28",
           "verification": "unverified",
           "excerpt": "Ransomware.live ghi nhận bài đăng của nhóm N0n về \"175 Hospital\" (phát hiện 2026-12-28, mốc ước tính 2026-12-21)."
+        }
+      ]
+    },
+    {
+      "id": "inc-2026-1227-be-wallonie-bruxelles",
+      "occurredAt": "2026-12-27",
+      "disclosedAt": "2026-12-27",
+      "countryCode": "056",
+      "countryIso2": "BE",
+      "countryName": "Bỉ",
+      "location": "Brussels",
+      "organization": "Liên đoàn Wallonie-Bruxelles (Fédération Wallonie-Bruxelles & ETNIC)",
+      "sector": "Chính phủ & Dịch vụ công",
+      "attackType": "Xâm nhập hệ thống",
+      "severity": "critical",
+      "threatActor": "Chưa xác định",
+      "attackVector": "Sự cố an ninh mạng nghiêm trọng nhắm vào nhiều hạ tầng CNTT do cơ quan công nghệ công ETNIC vận hành",
+      "cve": null,
+      "mitigationStatus": "Đang điều tra",
+      "impact": {
+        "headline": "Ngừng hoạt động nhiều cổng dịch vụ công & cổng giáo dục (enseignement.be); lương giáo viên và công chức không bị đe dọa",
+        "recordsExposed": "Đang điều tra xem dữ liệu cá nhân có bị truy cập trái phép hay không",
+        "financialLoss": "Chưa công bố",
+        "operationalDisruption": "Cổng chính phủ cộng đồng Pháp ngữ, cổng giáo dục enseignement.be và nhiều hệ thống ETNIC ngừng hoặc gián đoạn từ 27–28/12",
+        "details": "Tối 27/12/2026, Văn phòng Thủ hiến Elisabeth Degryse xác nhận Liên đoàn Wallonie-Bruxelles gặp sự cố an ninh mạng nghiêm trọng làm gián đoạn nhiều hạ tầng CNTT và cổng thông tin (gồm enseignement.be). Đội ứng cứu khẩn cấp phối hợp ETNIC đang điều tra nguyên nhân và đánh giá nguy cơ lộ dữ liệu; tiền lương giáo viên và công chức được xác nhận an toàn."
+      },
+      "summary": "Chính quyền Cộng đồng Pháp ngữ Bỉ (Liên đoàn Wallonie-Bruxelles) xác nhận tối 27/12/2026 gặp sự cố an ninh mạng nghiêm trọng làm gián đoạn cổng chính phủ, cổng giáo dục enseignement.be và nhiều hệ thống của đối tác CNTT công ETNIC.",
+      "technicalNotes": "Trang web nghị viện vẫn hoạt động bình thường, nhưng ít nhất 5 cổng thông tin và giáo dục vẫn không thể truy cập vào sáng 28/12. Nguồn gốc báo chí Bỉ ban đầu từ Le Soir, RTL Info và hãng thông tấn Belga.",
+      "timeline": [
+        {
+          "date": "2026-12-27",
+          "event": "Phát hiện sự cố an ninh mạng nghiêm trọng; Văn phòng Thủ hiến Elisabeth Degryse công bố và kích hoạt tổ ứng cứu với ETNIC"
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Nhiều cổng giáo dục và dịch vụ công tiếp tục gián đoạn; xác nhận chi trả lương không bị ảnh hưởng"
+        }
+      ],
+      "sources": [
+        {
+          "type": "press",
+          "title": "Belgian education sites go offline after cybersecurity incident (Fédération Wallonie-Bruxelles)",
+          "publisher": "Hacked.com (dẫn thông báo Văn phòng Thủ hiến Degryse)",
+          "url": "https://hacked.com/news/federation-wallonie-bruxelles-it-services-disrupted/",
+          "publishedAt": "2026-12-28",
+          "verification": "verified",
+          "excerpt": "Xác nhận 5 trang web chính quyền và giáo dục của Liên đoàn Wallonie-Bruxelles ngừng truy cập sau sự cố ngày 27/12, tổ khủng hoảng đang phối hợp ETNIC."
+        },
+        {
+          "type": "personal",
+          "title": "Cyber incident at Wallonia-Brussels Federation: what we know (citing Belga / L'Avenir)",
+          "publisher": "Vanoirbeek (Chuyên gia an ninh mạng Bỉ — dẫn Belga)",
+          "url": "https://www.vanoirbeek.com/en/blog/wallonia-brussels-federation-cyberattack",
+          "publishedAt": "2026-12-28",
+          "verification": "verified",
+          "excerpt": "Tổng hợp từ hãng tin Belga về thông báo của Văn phòng Thủ hiến Elisabeth Degryse tối 27/12 và tình trạng khắc phục cùng ETNIC."
+        },
+        {
+          "type": "press",
+          "title": "Nhiều ngân hàng Bỉ tạm ngắt dịch vụ trực tuyến trước làn sóng tấn công mạng",
+          "publisher": "VietnamPlus (TTXVN)",
+          "url": "https://www.vietnamplus.vn/nhieu-ngan-hang-bi-tam-ngat-dich-vu-truc-tuyen-truoc-lan-song-tan-cong-mang-post1157225.vnp",
+          "publishedAt": "2026-12-28",
+          "verification": "verified",
+          "excerpt": "TTXVN dẫn thông báo tối 27/12 của Văn phòng Thủ hiến Elisabeth Degryse về sự cố an ninh mạng nghiêm trọng tại Liên đoàn Wallonie-Bruxelles."
         }
       ]
     },
@@ -1134,6 +1335,58 @@
           "publishedAt": "2026-12-28",
           "verification": "verified",
           "excerpt": "Theo dõi đối chiếu từ công bố ngân hàng/cơ quan quản lý: Ngừng dịch vụ ngân hàng trực tuyến và ứng dụng di động sau sự cố an ninh mạng (Hồ sơ: Có rò rỉ dữ liệu (chưa công bố số lượng bản ghi); Thiệt hại tiền: Chưa ghi nhận thất thoát tiền trực tiếp)."
+        }
+      ]
+    },
+    {
+      "id": "inc-2026-1226-be-mr-party",
+      "occurredAt": "2026-12-25",
+      "disclosedAt": "2026-12-26",
+      "countryCode": "056",
+      "countryIso2": "BE",
+      "countryName": "Bỉ",
+      "location": "Brussels",
+      "organization": "Đảng Phong trào Cải cách Bỉ (Mouvement Réformateur — MR)",
+      "sector": "Chính phủ & Dịch vụ công",
+      "attackType": "Rò rỉ dữ liệu",
+      "severity": "high",
+      "threatActor": "Chưa xác định",
+      "attackVector": "Xâm nhập hệ thống lưu trữ danh sách thành viên/người ủng hộ và công khai dữ liệu",
+      "cve": null,
+      "mitigationStatus": "Đang điều tra",
+      "impact": {
+        "headline": "Tin tặc công khai dữ liệu cá nhân của nhiều thành viên và người ủng hộ đảng MR",
+        "recordsExposed": "Dữ liệu cá nhân nhiều thành viên & người ủng hộ đảng MR (chưa công bố con số cuối cùng)",
+        "financialLoss": "Chưa công bố",
+        "operationalDisruption": "Điều tra nguồn rò rỉ và thông báo rủi ro lừa đảo tới người ủng hộ",
+        "details": "Tin tặc đã đăng tải công khai thông tin cá nhân liên quan tới các thành viên và người ủng hộ của Đảng Phong trào Cải cách (MR) tại Bỉ trong đợt tấn công diện rộng vào các tổ chức chính trị và công quyền nước này cuối tháng 12/2026."
+      },
+      "summary": "Đảng Phong trào Cải cách Bỉ (Mouvement Réformateur — MR) bị tin tặc xâm nhập và công khai dữ liệu cá nhân của nhiều thành viên và người ủng hộ vào cuối tháng 12/2026.",
+      "technicalNotes": "Sự cố được ghi nhận cùng làn sóng tấn công nhắm vào hàng loạt cơ quan và tổ chức lớn của Bỉ (FPS Finance, bpost, Solidaris Brabant, Liên đoàn Wallonie-Bruxelles).",
+      "timeline": [
+        {
+          "date": "2026-12-26",
+          "event": "Báo chí đưa tin tin tặc công khai dữ liệu cá nhân người ủng hộ đảng MR"
+        }
+      ],
+      "sources": [
+        {
+          "type": "press",
+          "title": "Cyberattack Exposes Member Data at Belgium's MR Party",
+          "publisher": "TMC Insight",
+          "url": "https://insight.tmcnet.com/insight/cyberattack-exposes-member-data-at-belgiums-mr-party-33f92d",
+          "publishedAt": "2026-12-26",
+          "verification": "verified",
+          "excerpt": "TMC Insight xác nhận tin tặc đã công khai thông tin cá nhân liên quan đến đảng Mouvement Réformateur (MR) của Bỉ."
+        },
+        {
+          "type": "press",
+          "title": "Nhiều ngân hàng Bỉ tạm ngắt dịch vụ trực tuyến trước làn sóng tấn công mạng",
+          "publisher": "VietnamPlus (TTXVN)",
+          "url": "https://www.vietnamplus.vn/nhieu-ngan-hang-bi-tam-ngat-dich-vu-truc-tuyen-truoc-lan-song-tan-cong-mang-post1157225.vnp",
+          "publishedAt": "2026-12-28",
+          "verification": "verified",
+          "excerpt": "TTXVN ghi nhận vụ lộ dữ liệu nhiều người ủng hộ đảng Phong trào Cải cách (MR) trong chuỗi sự cố an ninh mạng tại Bỉ."
         }
       ]
     },
@@ -2328,6 +2581,71 @@
           "publishedAt": "2026-12-28",
           "verification": "verified",
           "excerpt": "Theo dõi đối chiếu từ công bố ngân hàng/cơ quan quản lý: Ngừng hoạt động ứng dụng, thẻ và máy rút tiền ATM sau cuộc tấn công mạng (Hồ sơ: Chưa ghi nhận rò rỉ bản ghi khách hàng; Thiệt hại tiền: Chưa ghi nhận thất thoát tiền trực tiếp)."
+        }
+      ]
+    },
+    {
+      "id": "inc-2026-1222-be-bpost",
+      "occurredAt": "2026-12-18",
+      "disclosedAt": "2026-12-22",
+      "countryCode": "056",
+      "countryIso2": "BE",
+      "countryName": "Bỉ",
+      "location": "Brussels",
+      "organization": "Bưu chính Bỉ (bpost — Dịch vụ Sign4Me)",
+      "sector": "Vận tải & Logistics",
+      "attackType": "Rò rỉ dữ liệu",
+      "severity": "critical",
+      "threatActor": "Chưa xác định",
+      "attackVector": "Xâm nhập hệ thống lưu trữ dữ liệu định danh người dùng dịch vụ giao thư bảo đảm Sign4Me",
+      "cve": null,
+      "mitigationStatus": "Đã cô lập",
+      "impact": {
+        "headline": "Đánh cắp dữ liệu thẻ căn cước của 292.000 người dùng dịch vụ Sign4Me (không ảnh hưởng người đăng nhập bằng itsme)",
+        "recordsExposed": "292.000 công dân Bỉ (dữ liệu thẻ căn cước eID / Sign4Me)",
+        "financialLoss": "Chưa công bố",
+        "operationalDisruption": "Thông báo diện rộng cho 292.000 khách hàng và phối hợp cơ quan bảo vệ dữ liệu Bỉ",
+        "details": "Bưu chính quốc gia Bỉ (bpost) báo cáo hệ thống bị tấn công vào ngày 18/12 và xác nhận tối 22/12 rằng dữ liệu thẻ căn cước của 292.000 người dùng dịch vụ nhận thư bảo đảm Sign4Me đã bị đánh cắp. Người dùng đăng ký Sign4Me thông qua ứng dụng định danh itsme không bị lộ."
+      },
+      "summary": "Bưu chính Bỉ (bpost) xác nhận tối 22/12/2026 rằng cuộc tấn công mạng phát hiện từ ngày 18/12 đã đánh cắp dữ liệu thẻ căn cước của 292.000 khách hàng sử dụng dịch vụ Sign4Me.",
+      "technicalNotes": "Diễn ra trong cùng tuần lễ khủng hoảng an ninh mạng tại Bỉ và châu Âu cùng Eurostar, Argenta và FPS Finance.",
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "event": "bpost thông báo hệ thống bị tấn công mạng"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "bpost xác nhận dữ liệu thẻ căn cước của 292.000 người dùng Sign4Me bị đánh cắp"
+        }
+      ],
+      "sources": [
+        {
+          "type": "personal",
+          "title": "bpost hacked: identity card data of 292,000 Sign4Me users stolen",
+          "publisher": "Vanoirbeek (Chuyên gia an ninh mạng Bỉ — dẫn xác nhận của bpost)",
+          "url": "https://www.vanoirbeek.com/en/blog/bpost-data-breach-identity-cards-sign4me",
+          "publishedAt": "2026-12-23",
+          "verification": "verified",
+          "excerpt": "Dẫn xác nhận tối 22/12 của bpost về việc 292.000 người dùng Sign4Me bị đánh cắp dữ liệu căn cước, trong khi người đăng ký qua itsme an toàn."
+        },
+        {
+          "type": "press",
+          "title": "Cyberattacks hit major companies in Belgium, putting customer data at risk",
+          "publisher": "Anadolu Agency (AA)",
+          "url": "https://www.aa.com.tr/en/science-technology/cyberattacks-hit-major-companies-in-belgium-putting-customer-data-at-risk/4165860",
+          "publishedAt": "2026-12-21",
+          "verification": "verified",
+          "excerpt": "Anadolu Agency đưa tin chuỗi tấn công nhắm vào bpost, Argenta, Carrefour và Eurostar tại Bỉ."
+        },
+        {
+          "type": "press",
+          "title": "Eurostar hit by cyber-attack that may have stolen customer travel details (referencing bpost)",
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+          "publishedAt": "2026-12-22",
+          "verification": "verified",
+          "excerpt": "The Guardian xác nhận Bưu chính Bỉ bpost thông báo hệ thống bị tấn công mạng vào thứ Sáu 18/12."
         }
       ]
     },
@@ -3639,7 +3957,7 @@
     },
     {
       "id": "inc-2026-bc-1220-be-argenta",
-      "occurredAt": "2026-12-20",
+      "occurredAt": "2026-12-18",
       "disclosedAt": "2026-12-20",
       "countryCode": "056",
       "countryIso2": "BE",
@@ -3657,10 +3975,10 @@
         "headline": "Lộ 3,000 bản ghi — Lộ thông tin khách hàng từ các biểu mẫu liên hệ",
         "recordsExposed": "3,000 bản ghi",
         "financialLoss": "Chưa ghi nhận thất thoát tiền trực tiếp",
-        "operationalDisruption": "Thông báo công khai theo quy định và rà soát phạm vi dữ liệu bị ảnh hưởng",
+        "operationalDisruption": "Đóng website công khai ngay trong ngày 18/12; dịch vụ ngân hàng trực tuyến vẫn vận hành; cảnh báo lừa đảo có chủ đích",
         "details": "Argenta (Bỉ) công bố sự cố an ninh mạng ngày Dec 20/2026: Lộ thông tin khách hàng từ các biểu mẫu liên hệ. Quy mô bản ghi: 3,000 bản ghi. Thiệt hại tiền: Chưa ghi nhận thất thoát tiền trực tiếp."
       },
-      "summary": "Ngân hàng Argenta (Bỉ) nằm trong danh sách các tổ chức tài chính bị ảnh hưởng bởi làn sóng tấn công mạng cuối năm 2026 (công bố Dec 20/2026): Lộ thông tin khách hàng từ các biểu mẫu liên hệ.",
+      "summary": "Ngày 18/12/2026, ngân hàng Argenta (Bỉ) phát hiện tin tặc tiếp cận thông tin trong khoảng 3.000 biểu mẫu liên hệ, buộc đóng website công khai ngay trong ngày và châm ngòi cho đợt tạm ngắt phòng ngừa tại nhiều ngân hàng Bỉ khác.",
       "technicalNotes": "Trích từ bảng tổng hợp Banks Hacked 2026 của Batcoinz Research (chỉ đưa vào danh sách các vụ việc có xác nhận công khai từ ngân hàng, cơ quan quản lý, tòa án, hồ sơ chứng khoán hoặc báo chí chính thống; loại trừ các tuyên bố đơn phương từ tin tặc).",
       "timeline": [
         {
@@ -3677,6 +3995,24 @@
           "publishedAt": "2026-12-28",
           "verification": "verified",
           "excerpt": "Theo dõi đối chiếu từ công bố ngân hàng/cơ quan quản lý: Lộ thông tin khách hàng từ các biểu mẫu liên hệ (Hồ sơ: 3,000 bản ghi; Thiệt hại tiền: Chưa ghi nhận thất thoát tiền trực tiếp)."
+        },
+        {
+          "type": "press",
+          "title": "Cyberattacks hit major companies in Belgium, putting customer data at risk (Argenta, bpost, Carrefour, Eurostar)",
+          "publisher": "Anadolu Agency (AA)",
+          "url": "https://www.aa.com.tr/en/science-technology/cyberattacks-hit-major-companies-in-belgium-putting-customer-data-at-risk/4165860",
+          "publishedAt": "2026-12-21",
+          "verification": "verified",
+          "excerpt": "Anadolu Agency ghi nhận ngân hàng Argenta bị tấn công cùng loạt doanh nghiệp lớn tại Bỉ."
+        },
+        {
+          "type": "press",
+          "title": "Nhiều ngân hàng Bỉ tạm ngắt dịch vụ trực tuyến trước làn sóng tấn công mạng",
+          "publisher": "VietnamPlus (TTXVN tại Brussels)",
+          "url": "https://www.vietnamplus.vn/nhieu-ngan-hang-bi-tam-ngat-dich-vu-truc-tuyen-truoc-lan-song-tan-cong-mang-post1157225.vnp",
+          "publishedAt": "2026-12-28",
+          "verification": "verified",
+          "excerpt": "TTXVN xác nhận ngày 18/12 Argenta phát hiện lộ ~3.000 biểu mẫu liên hệ, đóng website công khai ngay trong ngày và cảnh báo lừa đảo mục tiêu."
         }
       ]
     },
@@ -3853,6 +4189,75 @@
           "publishedAt": "2026-12-28",
           "verification": "verified",
           "excerpt": "Theo dõi đối chiếu từ công bố ngân hàng/cơ quan quản lý: Tạm ngừng dịch vụ chi nhánh tại Kenya sau cuộc tấn công mạng (Hồ sơ: Chưa ghi nhận rò rỉ bản ghi khách hàng; Thiệt hại tiền: Chưa ghi nhận thất thoát tiền trực tiếp)."
+        }
+      ]
+    },
+    {
+      "id": "inc-2026-1218-be-fps-finance",
+      "occurredAt": "2026-12-15",
+      "disclosedAt": "2026-12-18",
+      "countryCode": "056",
+      "countryIso2": "BE",
+      "countryName": "Bỉ",
+      "location": "Brussels",
+      "organization": "Bộ Tài chính Liên bang Bỉ (FPS Finance / SPF Finances)",
+      "sector": "Chính phủ & Dịch vụ công",
+      "attackType": "Rò rỉ dữ liệu",
+      "severity": "critical",
+      "threatActor": "Chưa xác định",
+      "attackVector": "Lợi dụng các định danh có sẵn (số đăng ký quốc gia/họ tên) truy vấn và trích xuất hàng loạt dữ liệu thuế qua kênh trao đổi điện tử",
+      "cve": null,
+      "mitigationStatus": "Đã cô lập",
+      "impact": {
+        "headline": "Đánh cắp dữ liệu cá nhân ~600.000 người nộp thuế Bỉ, gồm địa chỉ nhà & số tài khoản ngân hàng của 27.000 người",
+        "recordsExposed": "~600.000 công dân Bỉ (27.000 người bị lộ thêm địa chỉ nhà & số tài khoản ngân hàng từ hồ sơ trước giữa 2020)",
+        "financialLoss": "Chưa công bố (cảnh báo nguy cơ lừa đảo mục tiêu tinh vi)",
+        "operationalDisruption": "Tạm ngừng kênh trao đổi dữ liệu điện tử bị ảnh hưởng; gửi thông báo cá nhân tới nạn nhân từ 21/12; báo cáo CCB & Cảnh sát Liên bang",
+        "details": "Bộ Tài chính Liên bang Bỉ (FPS Finance / SPF Finances) công bố ngày 18/12 (cập nhật 23/12) rằng kẻ tấn công đã âm thầm trích xuất dữ liệu của khoảng 600.000 người nộp thuế trong nhiều ngày (chủ yếu họ tên và mã bưu chính; riêng ~27.000 hồ sơ từ trước giữa năm 2020 bị lộ cả địa chỉ và số tài khoản ngân hàng)."
+      },
+      "summary": "Bộ Tài chính Liên bang Bỉ (FPS Finance / SPF Finances) xác nhận ngày 18/12/2026 về một cuộc tấn công mạng đánh cắp dữ liệu cá nhân của khoảng 600.000 công dân Bỉ, trong đó 27.000 người bị lộ cả địa chỉ nhà và số tài khoản ngân hàng.",
+      "technicalNotes": "FPS Finance đã thông báo tới Trung tâm An ninh mạng Bỉ (CCB), Cơ quan Bảo vệ Dữ liệu và Cảnh sát Liên bang; lưu ý dữ liệu bị lấy không đủ để đăng nhập ngân hàng hay vượt xác thực itsme nhưng có thể phục vụ các chiến dịch lừa đảo mạo danh thuyết phục cao.",
+      "timeline": [
+        {
+          "date": "2026-12-15",
+          "event": "Kẻ tấn công thực hiện truy vấn trích xuất dữ liệu kéo dài nhiều ngày trước khi hệ thống giám sát phát hiện"
+        },
+        {
+          "date": "2026-12-18",
+          "event": "FPS Finance công bố sự cố ảnh hưởng ~600.000 người và tạm ngừng kênh trao đổi dữ liệu liên quan"
+        },
+        {
+          "date": "2026-12-23",
+          "event": "FPS Finance cập nhật thông báo chính thức trên cổng fin.belgium.be và tiếp tục liên hệ người bị ảnh hưởng"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "title": "[Update 23.12.2026] FPS Finance targeted by a cyberattack",
+          "publisher": "Bộ Tài chính Liên bang Bỉ (fin.belgium.be — Thông báo chính thức)",
+          "url": "https://fin.belgium.be/en/news/update-23122026-fps-finance-targeted-cyberattack",
+          "publishedAt": "2026-12-23",
+          "verification": "verified",
+          "excerpt": "Thông báo chính thức từ FPS Finance xác nhận cuộc tấn công mạng và việc phối hợp với Trung tâm An ninh mạng Bỉ (CCB)."
+        },
+        {
+          "type": "press",
+          "title": "Data of 600,000 Belgians stolen in cyberattack on federal finance department",
+          "publisher": "Anadolu Agency (AA)",
+          "url": "https://www.aa.com.tr/en/europe/data-of-600-000-belgians-stolen-in-cyberattack-on-federal-finance-department/4164125",
+          "publishedAt": "2026-12-18",
+          "verification": "verified",
+          "excerpt": "Anadolu Agency tường thuật vụ rò rỉ dữ liệu 600.000 công dân Bỉ tại Bộ Tài chính liên bang."
+        },
+        {
+          "type": "press",
+          "title": "Belgium FPS Finance Breach: Data of 600,000 Taxpayers Stolen, Bank Details Exposed for 27,000",
+          "publisher": "Otecosystem / CyberDelegate",
+          "url": "https://otecosystem.com/belgium-fps-finance-data-breach-600000/",
+          "publishedAt": "2026-12-20",
+          "verification": "verified",
+          "excerpt": "Tổng hợp chi tiết phạm vi 600.000 người nộp thuế và 27.000 hồ sơ trước giữa 2020 bị lộ số tài khoản ngân hàng."
         }
       ]
     },
@@ -4111,6 +4516,62 @@
           "publishedAt": "2026-12-28",
           "verification": "verified",
           "excerpt": "Theo dõi đối chiếu từ công bố ngân hàng/cơ quan quản lý: Tạm ngừng ứng dụng ngân hàng di động (Hồ sơ: Chưa ghi nhận rò rỉ bản ghi khách hàng; Thiệt hại tiền: Chưa ghi nhận thất thoát tiền trực tiếp)."
+        }
+      ]
+    },
+    {
+      "id": "inc-2026-1214-be-solidaris-brabant",
+      "occurredAt": "2026-12-14",
+      "disclosedAt": "2026-12-17",
+      "countryCode": "056",
+      "countryIso2": "BE",
+      "countryName": "Bỉ",
+      "location": "Brussels / Brabant",
+      "organization": "Quỹ Bảo hiểm Y tế Solidaris Brabant",
+      "sector": "Y tế",
+      "attackType": "Rò rỉ dữ liệu",
+      "severity": "high",
+      "threatActor": "Chưa xác định",
+      "attackVector": "Xâm nhập cổng trực tuyến quản lý hội viên bảo hiểm y tế",
+      "cve": null,
+      "mitigationStatus": "Đã cô lập",
+      "impact": {
+        "headline": "Đánh cắp dữ liệu cá nhân hội viên bảo hiểm y tế bao gồm số tài khoản ngân hàng; tạm ngừng cổng trực tuyến",
+        "recordsExposed": "Hội viên Quỹ bảo hiểm y tế Solidaris Brabant (gồm số tài khoản ngân hàng)",
+        "financialLoss": "Chưa công bố",
+        "operationalDisruption": "Tạm ngừng cổng dịch vụ trực tuyến sau khi phát hiện xâm nhập ngày 14/12",
+        "details": "Quỹ bảo hiểm y tế Solidaris Brabant (Bỉ) phải tạm đóng cổng trực tuyến sau khi phát hiện xâm nhập ngày 14/12/2026 và xác nhận ngày 17–18/12 rằng tin tặc đã đánh cắp dữ liệu cá nhân hội viên bao gồm cả số tài khoản ngân hàng."
+      },
+      "summary": "Quỹ bảo hiểm y tế Solidaris Brabant (Bỉ) xác nhận ngày 17–18/12/2026 rằng tin tặc đã xâm nhập hệ thống từ ngày 14/12, buộc tạm đóng cổng trực tuyến và làm lộ dữ liệu cá nhân kèm số tài khoản ngân hàng của hội viên.",
+      "technicalNotes": "Một trong những vụ mở đầu cho chuỗi sự cố liên hoàn nhắm vào khu vực công, tài chính và y tế tại Bỉ giữa tháng 12/2026.",
+      "timeline": [
+        {
+          "date": "2026-12-14",
+          "event": "Phát hiện xâm nhập trái phép và tạm ngừng cổng trực tuyến Solidaris Brabant"
+        },
+        {
+          "date": "2026-12-18",
+          "event": "Xác nhận dữ liệu cá nhân và số tài khoản ngân hàng của hội viên bị đánh cắp"
+        }
+      ],
+      "sources": [
+        {
+          "type": "press",
+          "title": "Cyberattack exposes personal data of Belgian health insurer's members (Solidaris Brabant)",
+          "publisher": "Anadolu Agency (AA)",
+          "url": "https://www.aa.com.tr/en/europe/cyberattack-exposes-personal-data-of-belgian-health-insurer-s-members/4163252",
+          "publishedAt": "2026-12-18",
+          "verification": "verified",
+          "excerpt": "Anadolu Agency tường thuật xác nhận của Solidaris Brabant về vụ tin tặc đánh cắp dữ liệu cá nhân hội viên."
+        },
+        {
+          "type": "press",
+          "title": "Cyberattack Wave Hits Belgian Tax Office, bpost and Argenta (Solidaris Brabant)",
+          "publisher": "The European Post",
+          "url": "https://theeuropeanpost.eu/brussels-today/cyberattack-wave-hits-belgian-tax-office-bpost-and-argenta/",
+          "publishedAt": "2026-12-21",
+          "verification": "verified",
+          "excerpt": "Xác nhận Solidaris Brabant tạm ngừng cổng trực tuyến sau cuộc xâm nhập ngày 14/12."
         }
       ]
     },
