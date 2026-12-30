@@ -90,8 +90,31 @@
     return `${parts[2]}/${parts[1]}/${parts[0]}`;
   }
 
-  function getPrimaryDate(incident) {
+  function getOccurredDate(incident) {
+    return incident.occurredAt || incident.disclosedAt || "";
+  }
+
+  function getDisclosedDate(incident) {
     return incident.disclosedAt || incident.occurredAt || "";
+  }
+
+  function compareIncidentsByDateDesc(a, b) {
+    const occDiff = getOccurredDate(b).localeCompare(getOccurredDate(a));
+    if (occDiff !== 0) return occDiff;
+    const discDiff = getDisclosedDate(b).localeCompare(getDisclosedDate(a));
+    if (discDiff !== 0) return discDiff;
+    const sevDiff =
+      (SEVERITY_META[b.severity]?.rank || 0) - (SEVERITY_META[a.severity]?.rank || 0);
+    if (sevDiff !== 0) return sevDiff;
+    return String(a.organization || "").localeCompare(String(b.organization || ""), "vi");
+  }
+
+  function compareIncidentsByDateAsc(a, b) {
+    const occDiff = getOccurredDate(a).localeCompare(getOccurredDate(b));
+    if (occDiff !== 0) return occDiff;
+    const discDiff = getDisclosedDate(a).localeCompare(getDisclosedDate(b));
+    if (discDiff !== 0) return discDiff;
+    return String(a.organization || "").localeCompare(String(b.organization || ""), "vi");
   }
 
   function loadCustomIncidents() {
@@ -128,10 +151,10 @@
 
     let latest = "";
     for (const inc of state.allIncidents) {
-      const d = getPrimaryDate(inc);
-      if (d && d > latest) {
-        latest = d;
-      }
+      const occ = getOccurredDate(inc);
+      const disc = getDisclosedDate(inc);
+      if (occ && occ > latest) latest = occ;
+      if (disc && disc > latest) latest = disc;
     }
 
     const hasRecentRelativeToToday = state.allIncidents.some((inc) => {
@@ -254,17 +277,20 @@
   function sortIncidents(list) {
     const sorted = [...list];
     if (state.sortBy === "date-desc") {
-      sorted.sort((a, b) => getPrimaryDate(b).localeCompare(getPrimaryDate(a)));
+      sorted.sort(compareIncidentsByDateDesc);
     } else if (state.sortBy === "date-asc") {
-      sorted.sort((a, b) => getPrimaryDate(a).localeCompare(getPrimaryDate(b)));
+      sorted.sort(compareIncidentsByDateAsc);
     } else if (state.sortBy === "severity-desc") {
       sorted.sort((a, b) => {
         const diff =
           (SEVERITY_META[b.severity]?.rank || 0) - (SEVERITY_META[a.severity]?.rank || 0);
-        return diff !== 0 ? diff : getPrimaryDate(b).localeCompare(getPrimaryDate(a));
+        return diff !== 0 ? diff : compareIncidentsByDateDesc(a, b);
       });
     } else if (state.sortBy === "country-asc") {
-      sorted.sort((a, b) => a.countryName.localeCompare(b.countryName, "vi"));
+      sorted.sort((a, b) => {
+        const countryDiff = a.countryName.localeCompare(b.countryName, "vi");
+        return countryDiff !== 0 ? countryDiff : compareIncidentsByDateDesc(a, b);
+      });
     }
     return sorted;
   }
@@ -286,7 +312,7 @@
       const entry = map.get(code);
       entry.count += 1;
       entry.organizations.push(inc.organization);
-      const dt = getPrimaryDate(inc);
+      const dt = getOccurredDate(inc);
       if (dt > entry.latestDate) {
         entry.latestDate = dt;
       }
@@ -1009,7 +1035,7 @@
     try {
       const [worldRes, incidentsRes] = await Promise.all([
         fetch("vendor/countries-110m.json"),
-        fetch("data/incidents.json")
+        fetch("data/incidents.json", { cache: "no-cache" })
       ]);
 
       if (!worldRes.ok || !incidentsRes.ok) {
