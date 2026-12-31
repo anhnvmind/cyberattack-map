@@ -489,7 +489,8 @@ body {
   cursor: pointer;
 }
 
-.country-path:hover {
+.country-path:hover,
+.country-path.is-hovered {
   stroke: var(--ink-primary);
   stroke-width: 1.15;
 }
@@ -510,6 +511,61 @@ body {
 .country-node.is-selected {
   stroke: var(--ink-primary);
   stroke-width: 2;
+}
+
+.vn-archipelago {
+  cursor: pointer;
+}
+
+.archipelago-ring {
+  fill: rgba(185, 28, 28, 0.045);
+  stroke: rgba(135, 18, 18, 0.42);
+  stroke-width: 0.7px;
+  stroke-dasharray: 1.9 1.35;
+  transition: fill 160ms ease, stroke 160ms ease;
+}
+
+.vn-archipelago:hover .archipelago-ring,
+.vn-archipelago.is-hovered .archipelago-ring,
+.vn-archipelago.is-selected .archipelago-ring {
+  fill: rgba(185, 28, 28, 0.12);
+  stroke: var(--ink-primary);
+}
+
+.archipelago-island {
+  stroke: #ffffff;
+  stroke-width: 0.42px;
+  transition: fill 220ms ease, stroke 140ms ease;
+}
+
+.vn-archipelago:hover .archipelago-island,
+.vn-archipelago.is-hovered .archipelago-island,
+.vn-archipelago.is-selected .archipelago-island {
+  stroke: var(--ink-primary);
+}
+
+.archipelago-label {
+  font-family: var(--font-sans);
+  font-size: 3.7px;
+  font-weight: 600;
+  fill: #27313d;
+  paint-order: stroke;
+  stroke: rgba(239, 243, 247, 0.94);
+  stroke-width: 1.1px;
+  stroke-linejoin: round;
+  pointer-events: none;
+  user-select: none;
+}
+
+.archipelago-sublabel {
+  font-weight: 500;
+  fill: #4b5563;
+}
+
+.vn-archipelago:hover .archipelago-label,
+.vn-archipelago.is-hovered .archipelago-label,
+.vn-archipelago.is-selected .archipelago-label {
+  fill: var(--ink-primary);
 }
 
 .map-zoom-controls {

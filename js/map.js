@@ -29,6 +29,53 @@
       .replace(/"/g, "&quot;");
   }
 
+  /**
+   * Vietnam's archipelagos in the East Sea (Biển Đông), explicitly rendered because
+   * Natural Earth 1:110m (countries-110m.json) omits small islands and archipelagos.
+   * Both are bound to Vietnam ("704") so fill color, selection, tooltip, and filtering
+   * stay synchronized with Vietnam's mainland polygon.
+   */
+  const VIETNAM_ARCHIPELAGOS = [
+    {
+      id: "hoang-sa",
+      code: "704",
+      shortLabel: "QĐ. Hoàng Sa",
+      subLabel: "(Việt Nam)",
+      ariaLabel: "Việt Nam",
+      center: [112.0, 16.45],
+      ringRx: 4.1,
+      ringRy: 3.2,
+      labelOffset: { dx: 2.0, dy: 6.0 },
+      islands: [
+        [112.34, 16.84], // Phú Lâm
+        [111.61, 16.53], // Hoàng Sa
+        [111.88, 16.58], // Quang Hòa / Hữu Nhật
+        [112.73, 16.66], // Linh Côn
+        [111.20, 15.78]  // Tri Tôn
+      ]
+    },
+    {
+      id: "truong-sa",
+      code: "704",
+      shortLabel: "QĐ. Trường Sa",
+      subLabel: "(Việt Nam)",
+      ariaLabel: "Việt Nam",
+      center: [113.5, 9.65],
+      ringRx: 5.8,
+      ringRy: 7.0,
+      labelOffset: { dx: -1.5, dy: 9.8 },
+      islands: [
+        [114.33, 11.43], // Song Tử Tây
+        [114.48, 10.38], // Sơn Ca / Nam Yết
+        [114.33, 9.88],  // Sinh Tồn
+        [113.70, 8.97],  // Phan Vinh
+        [114.66, 8.85],  // Tiên Nữ
+        [111.92, 8.64],  // Trường Sa Lớn
+        [112.90, 7.89]   // An Bang
+      ]
+    }
+  ];
+
   class CyberWorldMap {
     constructor({ containerEl, stageEl, tooltipEl, onSelectCountry }) {
       this.containerEl = containerEl;
@@ -49,6 +96,7 @@
       this.selectedCountry = null;
       this.pathElements = new Map();
       this.nodeElements = new Map();
+      this.archipelagoEntries = [];
       this.svgEl = null;
       this.viewportEl = null;
       this.projection = null;
@@ -138,20 +186,139 @@
         this.nodeElements.set(code, { el: circle, fallbackName: meta.name });
       }
 
+      // Vietnam's Hoàng Sa and Trường Sa archipelagos (omitted by 1:110m Natural Earth)
+      this._renderVietnamArchipelagos(ns, viewport);
+
       this.containerEl.innerHTML = "";
       this.containerEl.appendChild(svg);
 
+      this._applyArchipelagoZoomSizing();
       this._bindPanZoom();
+    }
+
+    _renderVietnamArchipelagos(ns, viewport) {
+      const archGroup = document.createElementNS(ns, "g");
+      archGroup.setAttribute("class", "vietnam-archipelagos-layer");
+      viewport.appendChild(archGroup);
+      this.archipelagoEntries = [];
+
+      for (const arch of VIETNAM_ARCHIPELAGOS) {
+        const centerPt = this.projection(arch.center);
+        if (!centerPt) continue;
+
+        const group = document.createElementNS(ns, "g");
+        group.setAttribute("class", "vn-archipelago");
+        group.setAttribute("data-code", arch.code);
+        group.setAttribute("data-archipelago", arch.id);
+        group.setAttribute("role", "button");
+        group.setAttribute("aria-label", arch.ariaLabel);
+
+        // Subtle dashed maritime ring + hit area for comfortable hover/click
+        const ring = document.createElementNS(ns, "ellipse");
+        ring.setAttribute("class", "archipelago-ring");
+        ring.setAttribute("cx", centerPt[0].toFixed(2));
+        ring.setAttribute("cy", centerPt[1].toFixed(2));
+        ring.setAttribute("rx", String(arch.ringRx));
+        ring.setAttribute("ry", String(arch.ringRy));
+        group.appendChild(ring);
+
+        // Representative island markers filled with Vietnam's heat color
+        const islandEls = [];
+        for (const coord of arch.islands) {
+          const pt = this.projection(coord);
+          if (!pt) continue;
+          const dot = document.createElementNS(ns, "circle");
+          dot.setAttribute("class", "archipelago-island");
+          dot.setAttribute("cx", pt[0].toFixed(2));
+          dot.setAttribute("cy", pt[1].toFixed(2));
+          dot.setAttribute("r", "1.15");
+          dot.setAttribute("fill", getHeatColor(0));
+          group.appendChild(dot);
+          islandEls.push(dot);
+        }
+
+        // Crisp haloed Vietnamese label
+        const labelX = centerPt[0] + arch.labelOffset.dx;
+        const labelY = centerPt[1] + arch.labelOffset.dy;
+        const label = document.createElementNS(ns, "text");
+        label.setAttribute("class", "archipelago-label");
+        label.setAttribute("x", labelX.toFixed(2));
+        label.setAttribute("y", labelY.toFixed(2));
+        label.setAttribute("text-anchor", "middle");
+
+        const line1 = document.createElementNS(ns, "tspan");
+        line1.setAttribute("x", labelX.toFixed(2));
+        line1.setAttribute("dy", "0");
+        line1.textContent = arch.shortLabel;
+
+        const line2 = document.createElementNS(ns, "tspan");
+        line2.setAttribute("class", "archipelago-sublabel");
+        line2.setAttribute("x", labelX.toFixed(2));
+        line2.setAttribute("dy", "1.15em");
+        line2.textContent = arch.subLabel;
+
+        label.appendChild(line1);
+        label.appendChild(line2);
+        group.appendChild(label);
+
+        this._bindCountryEvents(group, arch.code, "Việt Nam");
+        archGroup.appendChild(group);
+
+        this.archipelagoEntries.push({
+          id: arch.id,
+          code: arch.code,
+          groupEl: group,
+          ringEl: ring,
+          islandEls,
+          labelEl: label
+        });
+      }
+    }
+
+    _applyArchipelagoZoomSizing() {
+      const s = Math.max(1, this.scale);
+      const islandR = (1.15 / Math.pow(s, 0.48)).toFixed(2);
+      const islandStroke = (0.42 / Math.pow(s, 0.55)).toFixed(2);
+      const ringStroke = (0.7 / Math.pow(s, 0.65)).toFixed(2);
+      const dashLen = (1.9 / Math.pow(s, 0.6)).toFixed(2);
+      const gapLen = (1.35 / Math.pow(s, 0.6)).toFixed(2);
+      const fontSize = (3.7 / Math.pow(s, 0.6)).toFixed(2);
+      const labelStroke = (1.1 / Math.pow(s, 0.6)).toFixed(2);
+
+      for (const entry of this.archipelagoEntries) {
+        entry.ringEl.style.strokeWidth = `${ringStroke}px`;
+        entry.ringEl.style.strokeDasharray = `${dashLen} ${gapLen}`;
+        for (const dot of entry.islandEls) {
+          dot.setAttribute("r", islandR);
+          dot.style.strokeWidth = `${islandStroke}px`;
+        }
+        entry.labelEl.style.fontSize = `${fontSize}px`;
+        entry.labelEl.style.strokeWidth = `${labelStroke}px`;
+      }
+    }
+
+    _setCountryHover(code, isHovered) {
+      const pathEntry = this.pathElements.get(code);
+      if (pathEntry) {
+        pathEntry.el.classList.toggle("is-hovered", isHovered);
+      }
+      for (const entry of this.archipelagoEntries) {
+        if (entry.code === code) {
+          entry.groupEl.classList.toggle("is-hovered", isHovered);
+        }
+      }
     }
 
     _bindCountryEvents(el, code, fallbackName) {
       el.addEventListener("mouseenter", (evt) => {
+        this._setCountryHover(code, true);
         this._showTooltip(evt, code, fallbackName);
       });
       el.addEventListener("mousemove", (evt) => {
         this._positionTooltip(evt);
       });
       el.addEventListener("mouseleave", () => {
+        this._setCountryHover(code, false);
         this.tooltipEl.hidden = true;
       });
       el.addEventListener("click", (evt) => {
@@ -221,7 +388,7 @@
     }
 
     zoomAt(factor, cx = this.width / 2, cy = this.height / 2) {
-      const nextScale = Math.max(1, Math.min(5.5, this.scale * factor));
+      const nextScale = Math.max(1, Math.min(8, this.scale * factor));
       if (nextScale === this.scale) return;
       const ratio = nextScale / this.scale;
       this.tx = cx - ratio * (cx - this.tx);
@@ -265,6 +432,8 @@
           `translate(${this.tx.toFixed(2)}, ${this.ty.toFixed(2)}) scale(${this.scale.toFixed(3)})`
         );
       }
+
+      this._applyArchipelagoZoomSizing();
     }
 
     update(countryStatsMap, selectedCountryCode) {
@@ -285,6 +454,16 @@
         entry.el.setAttribute("r", count > 0 ? "5.8" : "3.6");
         entry.el.style.opacity = count > 0 || code === selectedCountryCode ? "1" : "0.45";
         entry.el.classList.toggle("is-selected", code === selectedCountryCode);
+      }
+
+      for (const entry of this.archipelagoEntries) {
+        const stats = countryStatsMap.get(entry.code);
+        const count = stats ? stats.count : 0;
+        const fillColor = getHeatColor(count);
+        for (const dot of entry.islandEls) {
+          dot.setAttribute("fill", fillColor);
+        }
+        entry.groupEl.classList.toggle("is-selected", entry.code === selectedCountryCode);
       }
     }
 

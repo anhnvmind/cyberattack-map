@@ -5,7 +5,7 @@
 ## Tính năng chính
 
 - **Bản đồ mật độ theo quốc gia (Choropleth World Map)**:
-  - Quốc gia có càng nhiều sự cố trong khoảng thời gian chọn sẽ càng chuyển sắc đỏ đậm (thang 6 mức từ xám nhạt `0` tới đỏ thẫm `13+`), hỗ trợ hiển thị cả các quốc đảo/thành phố nhỏ như Singapore, Hồng Kông, Andorra và Barbados.
+  - Quốc gia có càng nhiều sự cố trong khoảng thời gian chọn sẽ càng chuyển sắc đỏ đậm (thang 6 mức từ xám nhạt `0` tới đỏ thẫm `13+`), hỗ trợ hiển thị cả quần đảo Hoàng Sa và Trường Sa (thuộc Việt Nam) cùng các quốc đảo/vùng lãnh thổ nhỏ như Singapore, Hồng Kông, Andorra, Barbados và Malta.
   - Hỗ trợ phóng to/thu nhỏ, kéo di chuyển bản đồ, di chuột xem thống kê nhanh và nhấn trực tiếp vào quốc gia hoặc chip **Điểm nóng** để lọc danh sách sự cố.
 - **Lọc theo khoảng thời gian (mặc định 1 tháng gần nhất)**:
   - Các mốc nhanh: `7 ngày`, `1 tháng` (mặc định), `3 tháng`, `1 năm`, `Tất cả`.
